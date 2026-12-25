@@ -1,1 +1,39 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/outfits/80000037f3b105d2.prim].pc_prim","type":"PRIM","references":["0097F69B78D93F12",{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000002d1862971.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/800000006790488e.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000038f3b105d2.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000001e5c80a14.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000003af3b105d2.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000003bf3b105d2.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/800000046790488e.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000000ff18f1a5.mi].pc_mi","type":"normal"}]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/outfits/80000037f3b105d2.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		"0097F69B78D93F12",
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000002d1862971.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/800000006790488e.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000038f3b105d2.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000001e5c80a14.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000003af3b105d2.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000003bf3b105d2.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/800000046790488e.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000000ff18f1a5.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

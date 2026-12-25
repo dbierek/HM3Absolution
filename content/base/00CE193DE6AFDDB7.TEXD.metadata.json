@@ -1,1 +1,5 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/textures/80000022e24fafef_specular_20.texture].pc_mipblock1","type":"TEXD","references":[]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/textures/80000022e24fafef_specular_20.texture].pc_mipblock1",
+	"type": "TEXD",
+	"references": []
+}

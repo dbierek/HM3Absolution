@@ -1,1 +1,5 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/textures/80000004d1b36cab_alpha.texture].pc_mipblock1","type":"TEXD","references":[]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/textures/80000004d1b36cab_alpha.texture].pc_mipblock1",
+	"type": "TEXD",
+	"references": []
+}

@@ -1,1 +1,43 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/prims/80000019f8718e1a.prim].pc_prim","type":"PRIM","references":["[assembly:/_pro/scenes/navkit/hma/rigs/80000018f8718e1a.borg].pc_borg",{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000000c91915f5.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000001e5c80a14.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000001af8718e1a.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000001ff8718e1a.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000011f8718e1a.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000000bf8718e1a.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/800000003cdd1149.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000000ff8718e1a.mi].pc_mi","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000020f8718e1a.mi].pc_mi","type":"normal"}]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/prims/80000019f8718e1a.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		"[assembly:/_pro/scenes/navkit/hma/rigs/80000018f8718e1a.borg].pc_borg",
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000000c91915f5.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000001e5c80a14.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000001af8718e1a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000001ff8718e1a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000011f8718e1a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000000bf8718e1a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/800000003cdd1149.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000000ff8718e1a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000020f8718e1a.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

@@ -1,1 +1,83 @@
-{"LOCATION_PARENT_NAVKIT_HMA_ABSOLUTION":{"Guid":"57558e56-54a7-8321-ad61-496b7dd8c170","Type":"location","Subtype":"location","RMTPrice":-1,"GamePrice":-1,"IsPurchasable":false,"IsPublished":true,"IsDroppable":false,"Capabilities":[],"Qualities":{},"Properties":{"Icon":"images/navkit/hma_absolution/tile.jpg","LockedIcon":"images/navkit/hma_absolution/tile.jpg","DlcImage":"images/livetile/dlc/tile_hitman3.jpg","DlcName":"GAME_STORE_METADATA_S3_GAME_TITLE","IsLocked":false,"UpcomingContent":false,"UpcomingKey":"UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE","Background":"images/navkit/hma_absolution/location.jpg","Order":0,"LimitedLoadout":false,"NormalLoadoutUnlock":"","ProgressionKey":"LOCATION_NAVKIT_HMA_ABSOLUTION","Season":1,"RequiredResources":["[assembly:/_pro/scenes/navkit/absolution/scene_absolution.entity].entitytemplate"],"Entitlements":["H1_LEGACY_STANDARD"]}},"LOCATION_NAVKIT_HMA_ABSOLUTION":{"Guid":"6758be66-98e5-8039-adbe-c38db4320d8f","Type":"location","Subtype":"sublocation","RMTPrice":-1,"GamePrice":-1,"IsPurchasable":false,"IsPublished":true,"IsDroppable":false,"Capabilities":[],"Qualities":{},"Properties":{"ParentLocation":"LOCATION_PARENT_NAVKIT_HMA_ABSOLUTION","Icon":"images/navkit/hma_absolution/tile.jpg","LockedIcon":"images/navkit/hma_absolution/tile.jpg","DlcImage":"images/livetile/dlc/tile_hitman3.jpg","DlcName":"GAME_STORE_METADATA_S3_GAME_TITLE","IsLocked":false,"UpcomingContent":false,"UpcomingKey":"UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE","Background":"images/navkit/hma_absolution/mission.jpg","Order":0,"LimitedLoadout":false,"ProgressionKey":"LOCATION_NAVKIT_HMA_ABSOLUTION","CreateContractId":"d7cc42ca-3a71-8bc6-adef-58a7609370e3","HideProgression":false,"RequiredResources":["[assembly:/_pro/scenes/navkit/absolution/scene_absolution.entity].entitytemplate"],"Entitlements":["H1_LEGACY_EXPANSION"]}},"STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION":{"Guid":"46df099d-23ae-8007-a8a1-45ccf3149e59","Type":"access","Subtype":"startinglocation","RMTPrice":-1,"GamePrice":-1,"IsPurchasable":false,"IsPublished":true,"IsDroppable":false,"Capabilities":[],"Qualities":{},"Properties":{"Location":"LOCATION_NAVKIT_HMA_ABSOLUTION","RepositoryId":"7d5771d7-9623-8210-a83e-bb9f8c774181","Equip":[],"UnlockOrder":3}}}
+{
+	"LOCATION_PARENT_NAVKIT_HMA_ABSOLUTION": {
+		"Guid": "57558e56-54a7-8321-ad61-496b7dd8c170",
+		"Type": "location",
+		"Subtype": "location",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Icon": "images/navkit/hma_absolution/tile.jpg",
+			"LockedIcon": "images/navkit/hma_absolution/tile.jpg",
+			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
+			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
+			"IsLocked": false,
+			"UpcomingContent": false,
+			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			"Background": "images/navkit/hma_absolution/location.jpg",
+			"Order": 0,
+			"LimitedLoadout": false,
+			"NormalLoadoutUnlock": "",
+			"ProgressionKey": "LOCATION_NAVKIT_HMA_ABSOLUTION",
+			"Season": 1,
+			"RequiredResources": [
+				"[assembly:/_pro/scenes/navkit/absolution/scene_absolution.entity].entitytemplate"
+			],
+			"Entitlements": ["H1_LEGACY_STANDARD"]
+		}
+	},
+	"LOCATION_NAVKIT_HMA_ABSOLUTION": {
+		"Guid": "6758be66-98e5-8039-adbe-c38db4320d8f",
+		"Type": "location",
+		"Subtype": "sublocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"ParentLocation": "LOCATION_PARENT_NAVKIT_HMA_ABSOLUTION",
+			"Icon": "images/navkit/hma_absolution/tile.jpg",
+			"LockedIcon": "images/navkit/hma_absolution/tile.jpg",
+			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
+			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
+			"IsLocked": false,
+			"UpcomingContent": false,
+			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			"Background": "images/navkit/hma_absolution/mission.jpg",
+			"Order": 0,
+			"LimitedLoadout": false,
+			"ProgressionKey": "LOCATION_NAVKIT_HMA_ABSOLUTION",
+			"CreateContractId": "d7cc42ca-3a71-8bc6-adef-58a7609370e3",
+			"HideProgression": false,
+			"RequiredResources": [
+				"[assembly:/_pro/scenes/navkit/absolution/scene_absolution.entity].entitytemplate"
+			],
+			"Entitlements": ["H1_LEGACY_EXPANSION"]
+		}
+	},
+	"STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION": {
+		"Guid": "46df099d-23ae-8007-a8a1-45ccf3149e59",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_NAVKIT_HMA_ABSOLUTION",
+			"RepositoryId": "7d5771d7-9623-8210-a83e-bb9f8c774181",
+			"Equip": [],
+			"UnlockOrder": 3
+		}
+	}
+}

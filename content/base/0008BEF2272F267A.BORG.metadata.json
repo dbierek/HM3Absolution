@@ -1,1 +1,5 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/rigs/80000023f8718e1a.borg].pc_borg","type":"BORG","references":[]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/rigs/80000023f8718e1a.borg].pc_borg",
+	"type": "BORG",
+	"references": []
+}

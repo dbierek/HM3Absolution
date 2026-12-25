@@ -1,1 +1,10 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/prims/80000049e24fafef.prim].pc_prim","type":"PRIM","references":[{"id":"[assembly:/_pro/scenes/navkit/hma/materials/8000003fe24fafef.mi].pc_mi","type":"normal"}]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/prims/80000049e24fafef.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/8000003fe24fafef.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

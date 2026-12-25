@@ -1,1 +1,15 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/materials/80000001e5c80a14.mi].pc_mi","type":"MATI","references":[{"id":"[assembly:/_pro/scenes/navkit/hma/textures/80000003e5c80a14_normal.texture].pc_texture","type":"normal"},{"id":"006BC76DF396C49E","type":"normal"},{"id":"003D6525BEE360E1","type":"normal"},{"id":"006BC76DF396C49E","type":"normal"},"00E7D648A187A9C1",{"id":"007956B710BC19D2","type":"normal"}]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/materials/80000001e5c80a14.mi].pc_mi",
+	"type": "MATI",
+	"references": [
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/textures/80000003e5c80a14_normal.texture].pc_texture",
+			"type": "normal"
+		},
+		{ "id": "006BC76DF396C49E", "type": "normal" },
+		{ "id": "003D6525BEE360E1", "type": "normal" },
+		{ "id": "006BC76DF396C49E", "type": "normal" },
+		"00E7D648A187A9C1",
+		{ "id": "007956B710BC19D2", "type": "normal" }
+	]
+}

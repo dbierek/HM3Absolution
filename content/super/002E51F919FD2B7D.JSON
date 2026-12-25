@@ -1,1 +1,30 @@
-{"scene":"assembly:/_pro/scenes/navkit/absolution/scene_absolution.entity","actors":[],"entrances":[{"id":"7d5771d7-9623-8210-a83e-bb9f8c774181","isDefaultSpawn":true,"isPreferredSpawn":true,"WorldTransform":"0.99966, -0.026, 0, 0.026, 0.99966, 0, 0, 0, 1, 53.63812, 275.9848, 70.26686"}],"Exits":[{"id":"d5ca7582-f85e-8bb0-a141-286db72300ac","WorldTransform":"0.99974, -0.02293, 0, 0.02293, 0.99974, 0, 0, 0, 1, 133.3938, 263.97839, 69.237","RequireKey":false},{"id":"e4857526-d5c5-877e-a36e-2b1e04b27e8d","WorldTransform":"0.28585, -0.95827, 0, 0.95827, 0.28585, 0, 0, 0, 1, 87.46069, 229.7188, 67.233","RequireKey":false},{"id":"baa733f9-df62-8f88-a949-67f28486e382","WorldTransform":"-0.0281, 0.99961, 0, -0.99961, -0.0281, 0, 0, 0, 1, 50.15825, 275.34579, 70.26687","RequireKey":false}],"AgencyPickups":[]}
+{
+	"scene": "assembly:/_pro/scenes/navkit/absolution/scene_absolution.entity",
+	"actors": [],
+	"entrances": [
+		{
+			"id": "7d5771d7-9623-8210-a83e-bb9f8c774181",
+			"isDefaultSpawn": true,
+			"isPreferredSpawn": true,
+			"WorldTransform": "0.99966, -0.026, 0, 0.026, 0.99966, 0, 0, 0, 1, 53.63812, 275.9848, 70.26686"
+		}
+	],
+	"Exits": [
+		{
+			"id": "d5ca7582-f85e-8bb0-a141-286db72300ac",
+			"WorldTransform": "0.99974, -0.02293, 0, 0.02293, 0.99974, 0, 0, 0, 1, 133.3938, 263.97839, 69.237",
+			"RequireKey": false
+		},
+		{
+			"id": "e4857526-d5c5-877e-a36e-2b1e04b27e8d",
+			"WorldTransform": "0.28585, -0.95827, 0, 0.95827, 0.28585, 0, 0, 0, 1, 87.46069, 229.7188, 67.233",
+			"RequireKey": false
+		},
+		{
+			"id": "baa733f9-df62-8f88-a949-67f28486e382",
+			"WorldTransform": "-0.0281, 0.99961, 0, -0.99961, -0.0281, 0, 0, 0, 1, 50.15825, 275.34579, 70.26687",
+			"RequireKey": false
+		}
+	],
+	"AgencyPickups": []
+}

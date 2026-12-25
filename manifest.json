@@ -4,23 +4,15 @@
 	"id": "NavKit.HMAAbsolution",
 	"name": "Hitman: Absolution",
 	"description": "Hitman: Absolution's Absolution, exported from NavKit as a HITMAN 3 brick, with Hitman: Absolution's meshes, textures and static collision.",
-	"authors": [
-		"AtomicForce"
-	],
+	"authors": ["AtomicForce"],
 	"frameworkVersion": "3.0.0",
 	"url": null,
 	"conditions": {
-		"supportedGames": [
-			"h3"
-		]
+		"supportedGames": ["h3"]
 	},
 	"data": {
-		"contentFolders": [
-			"content"
-		],
-		"blobFolders": [
-			"blobs"
-		],
+		"contentFolders": ["content"],
+		"blobFolders": ["blobs"],
 		"localisation": {
 			"UI_NAVKIT_HMA_ABSOLUTION_CAMPAIGN": {
 				"english": "Absolution"
@@ -53,8 +45,6 @@
 				"english": "47 starts in Absolution."
 			}
 		},
-		"peacockPlugins": [
-			"NavKit.HMAAbsolution.plugin.js"
-		]
+		"peacockPlugins": ["NavKit.HMAAbsolution.plugin.js"]
 	}
 }

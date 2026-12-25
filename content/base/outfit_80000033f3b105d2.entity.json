@@ -1,1 +1,49 @@
-{"factory":"00795D777EC855C6","blueprint":"00901ADC6A421DFC","rootEntity":"fe59ef06878ac56f","subEntities":{"fe59ef06878ac56f":{"parent":null,"name":"Outfit","factory":"[assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base_m.entitytemplate].pc_entitytype","blueprint":"[assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base_m.entitytemplate].pc_entityblueprint","properties":{"m_pBonesAndCollisionResource":{"type":"ZRuntimeResourceID","value":{"id":"00E6D746D26D3871","type":"normal"}},"m_aBodyParts":{"type":"TArray<SEntityTemplateReference>","value":["fe494166b1543223"],"postInit":true}}},"fe494166b1543223":{"parent":"fe59ef06878ac56f","name":"Body","factory":"[modules:/zbodypartentity.class].pc_entitytype","blueprint":"[modules:/zbodypartentity.class].pc_entityblueprint","properties":{"m_pMeshResource":{"type":"ZRuntimeResourceID","value":{"id":"[assembly:/_pro/scenes/navkit/hma/outfits/80000033f3b105d2.prim].pc_prim","type":"normal"}}}}},"propertyOverrides":[],"overrideDeletes":[],"pinConnectionOverrides":[],"pinConnectionOverrideDeletes":[],"externalScenes":[],"subType":"template","quickEntityVersion":3.2,"extraFactoryReferences":[],"extraBlueprintReferences":[],"comments":[]}
+{
+	"factory": "00795D777EC855C6",
+	"blueprint": "00901ADC6A421DFC",
+	"rootEntity": "fe59ef06878ac56f",
+	"subEntities": {
+		"fe59ef06878ac56f": {
+			"parent": null,
+			"name": "Outfit",
+			"factory": "[assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base_m.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/_sourcefiles/outfit.template?/outfit_base_m.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_pBonesAndCollisionResource": {
+					"type": "ZRuntimeResourceID",
+					"value": { "id": "00E6D746D26D3871", "type": "normal" }
+				},
+				"m_aBodyParts": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["fe494166b1543223"],
+					"postInit": true
+				}
+			}
+		},
+		"fe494166b1543223": {
+			"parent": "fe59ef06878ac56f",
+			"name": "Body",
+			"factory": "[modules:/zbodypartentity.class].pc_entitytype",
+			"blueprint": "[modules:/zbodypartentity.class].pc_entityblueprint",
+			"properties": {
+				"m_pMeshResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/scenes/navkit/hma/outfits/80000033f3b105d2.prim].pc_prim",
+						"type": "normal"
+					}
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

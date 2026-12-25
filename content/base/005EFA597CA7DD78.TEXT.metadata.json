@@ -1,1 +1,10 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/textures/80000004a1e737ae.texture].pc_texture","type":"TEXT","references":[{"id":"[assembly:/_pro/scenes/navkit/hma/textures/80000004a1e737ae.texture].pc_mipblock1","type":"weak"}]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/textures/80000004a1e737ae.texture].pc_texture",
+	"type": "TEXT",
+	"references": [
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/textures/80000004a1e737ae.texture].pc_mipblock1",
+			"type": "weak"
+		}
+	]
+}

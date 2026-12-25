@@ -1,1 +1,5 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/alocs/8000002019c896bd.aloc].pc_aloc","type":"ALOC","references":[]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/alocs/8000002019c896bd.aloc].pc_aloc",
+	"type": "ALOC",
+	"references": []
+}

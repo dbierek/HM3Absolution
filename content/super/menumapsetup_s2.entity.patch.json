@@ -1,1 +1,38 @@
-{"factory":"[assembly:/_pro/scenes/bricks/menumapsetup_s2.brick].pc_entitytype","blueprint":"[assembly:/_pro/scenes/bricks/menumapsetup_s2.brick].pc_entityblueprint","patch":[{"AddEntity":["fe38fd301ae9ce4e",{"parent":"fef80c8ec3caf936","name":"Absolution (Hitman: Absolution)","factory":"[modules:/zentity.class].pc_entitytype","blueprint":"[modules:/zentity.class].pc_entityblueprint"}]},{"AddEntity":["fec04ec3a3c4ab75",{"parent":"fe38fd301ae9ce4e","name":"scene_absolution","factory":"[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entitytype","blueprint":"[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entityblueprint","properties":{"m_pMetaDataResource":{"type":"ZRuntimeResourceID","value":{"resource":"002E51F919FD2B7D","type":"normal"}}}}]}],"patchVersion":7}
+{
+	"factory": "[assembly:/_pro/scenes/bricks/menumapsetup_s2.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/bricks/menumapsetup_s2.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"AddEntity": [
+				"fe38fd301ae9ce4e",
+				{
+					"parent": "fef80c8ec3caf936",
+					"name": "Absolution (Hitman: Absolution)",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"fec04ec3a3c4ab75",
+				{
+					"parent": "fe38fd301ae9ce4e",
+					"name": "scene_absolution",
+					"factory": "[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/templates/ui/mapexportentities.template?/menumap.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_pMetaDataResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "002E51F919FD2B7D",
+								"type": "normal"
+							}
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

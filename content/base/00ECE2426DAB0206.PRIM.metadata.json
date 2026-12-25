@@ -1,1 +1,11 @@
-{"id":"[assembly:/_pro/scenes/navkit/hma/prims/8000000c5034cacd.prim].pc_prim","type":"PRIM","references":[{"id":"00719D4976B733B9","type":"normal"},{"id":"[assembly:/_pro/scenes/navkit/hma/materials/800000095034cacd.mi].pc_mi","type":"normal"}]}
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/prims/8000000c5034cacd.prim].pc_prim",
+	"type": "PRIM",
+	"references": [
+		{ "id": "00719D4976B733B9", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/scenes/navkit/hma/materials/800000095034cacd.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

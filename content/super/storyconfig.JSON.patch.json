@@ -1,1 +1,23 @@
-{"patch":[{"op":"add","path":"/0","value":{"Type":"mission","Name":"UI_NAVKIT_HMA_ABSOLUTION_CAMPAIGN","Image":"","Properties":{"BackgroundImage":"images/navkit/hma_absolution/campaign.jpg"},"StoryData":[{"Type":"Mission","Id":"f1ee2d9a-f65d-8d95-ac74-be4a445b26fe"}]}}],"id":"[assembly:/_pro/online/default/cloudstorage/resources/storyconfig.json].pc_json"}
+{
+	"patch": [
+		{
+			"op": "add",
+			"path": "/0",
+			"value": {
+				"Type": "mission",
+				"Name": "UI_NAVKIT_HMA_ABSOLUTION_CAMPAIGN",
+				"Image": "",
+				"Properties": {
+					"BackgroundImage": "images/navkit/hma_absolution/campaign.jpg"
+				},
+				"StoryData": [
+					{
+						"Type": "Mission",
+						"Id": "f1ee2d9a-f65d-8d95-ac74-be4a445b26fe"
+					}
+				]
+			}
+		}
+	],
+	"id": "[assembly:/_pro/online/default/cloudstorage/resources/storyconfig.json].pc_json"
+}
