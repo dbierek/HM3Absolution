@@ -1,0 +1,295 @@
+name: Release
+
+permissions:
+    contents: write
+    issues: write
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+    validate:
+        runs-on: ubuntu-latest
+        if: "!startsWith(github.ref, 'refs/tags/') && github.repository != 'hitman-rs/smf-mod'"
+
+        steps:
+            - uses: actions/checkout@v7
+
+            - name: Set up Node.js
+              uses: actions/setup-node@v7
+              with:
+                  node-version: 24
+
+            - name: Install apt dependencies (Linux)
+              uses: awalsh128/cache-apt-pkgs-action@acb598e5ddbc6f68a970c5da0688d2f3a9f04d05
+              with:
+                  packages: libwebkit2gtk-4.1-dev
+                  version: 1
+                  execute_install_scripts: true
+
+            - name: Install dependencies
+              run: |
+                  cd .github
+                  curl -L -o smf.zip https://github.com/hitman-rs/simple-mod-framework/releases/latest/download/Linux.zip
+                  unzip smf.zip
+
+            - name: Validate mod
+              run: node .github/validate.mjs
+
+    release:
+        runs-on: ubuntu-latest
+        if: "!startsWith(github.ref, 'refs/tags/') && github.repository != 'hitman-rs/smf-mod'"
+        needs: validate
+
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  ref: "main"
+                  fetch-depth: 0
+
+            - name: Set up Node.js
+              uses: actions/setup-node@v7
+              with:
+                  node-version: 24
+
+            - name: Cache Oxipng
+              uses: actions/cache@v6
+              with:
+                  path: ~/.cargo/
+                  key: ${{ runner.os }}-cargo
+
+            - name: Install Oxipng
+              run: |
+                  which oxipng || cargo install oxipng
+
+            - name: Install dependencies
+              run: npm install @biomejs/biome@2.5.14 conventional-changelog-conventionalcommits@^6.1.0 semantic-release-export-data@^1.0.1
+
+            - name: Create .releaserc
+              env:
+                  REPO_URL: ${{ format('https://github.com/{0}.git', github.repository) }}
+              run: |
+                  echo "{\"branches\":[\"main\"],\"plugins\":[[\"@semantic-release/commit-analyzer\",{\"preset\":\"conventionalcommits\",\"releaseRules\":[{\"type\":\"enhancement\",\"release\":\"minor\"}]}], \"semantic-release-export-data\"],\"repositoryUrl\":\"$REPO_URL\",\"tagFormat\":\"\${version}\"}" > .releaserc
+
+            - name: Get first commit
+              id: firstCommit
+              run: echo "FIRST_COMMIT=$(git rev-list --date-order main | tail -1)" >> $GITHUB_OUTPUT
+
+            - uses: mukunku/tag-exists-action@v1.2.0
+              id: checkTag
+              with:
+                  tag: "0.1.0"
+
+            - name: Create tag
+              if: ${{ steps.checkTag.outputs.exists == 'false' }}
+              uses: tvdias/github-tagger@v0.0.2
+              with:
+                  repo-token: ${{ secrets.GITHUB_TOKEN }}
+                  tag: "0.1.0"
+                  commit-sha: ${{ steps.firstCommit.outputs.FIRST_COMMIT }}
+
+            - name: Get new version
+              id: newVersion
+              run: npx --yes semantic-release@22 --branches main --dry-run
+              env:
+                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+            - name: Get latest framework version
+              id: latestFramework
+              uses: pozetroninc/github-action-get-latest-release@v0.7.0
+              with:
+                  repository: hitman-rs/simple-mod-framework
+                  token: ${{ secrets.GITHUB_TOKEN }}
+
+            - name: Close 7-Zip recommendation issue
+              if: ${{ vars.USE_7Z == 'true' }}
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              shell: bash
+              run: |
+                  set -euo pipefail
+
+                  gh issue list \
+                      --state open \
+                      --limit 100 \
+                      --json number,title \
+                      --jq '.[] | select(.title == "Enable 7-Zip compression to reduce filesize") | .number' |
+                      while read -r issue; do
+                          gh issue close "$issue"
+                      done
+
+            - name: Set up 7-Zip
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              uses: milliewalky/setup-7-zip@ce4c26956d369e4cce6c1a7c114a4ed6c98f458f
+
+            - name: Update manifest.json version
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              uses: jossef/action-set-json-field@v2
+              with:
+                  file: "manifest.json"
+                  field: "version"
+                  value: ${{ steps.newVersion.outputs.new-release-version }}
+
+            - name: Update manifest.json frameworkVersion
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              uses: jossef/action-set-json-field@v2
+              with:
+                  file: "manifest.json"
+                  field: "frameworkVersion"
+                  value: ${{ steps.latestFramework.outputs.release }}
+
+            - name: Update manifest.json url
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              uses: jossef/action-set-json-field@v2
+              with:
+                  file: "manifest.json"
+                  field: "url"
+                  value: ${{ format('https://github.com/{0}', github.repository) }}
+
+            - name: Get mod ID
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              id: modID
+              uses: notiz-dev/github-action-json-property@release
+              with:
+                  path: "manifest.json"
+                  prop_path: "id"
+
+            - name: Get mod name
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              id: modName
+              uses: notiz-dev/github-action-json-property@release
+              with:
+                  path: "manifest.json"
+                  prop_path: "name"
+
+            - name: Get mod description
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              id: modDesc
+              uses: notiz-dev/github-action-json-property@release
+              with:
+                  path: "manifest.json"
+                  prop_path: "description"
+
+            - name: Get mod authors
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              id: modAuthors
+              uses: notiz-dev/github-action-json-property@release
+              with:
+                  path: "manifest.json"
+                  prop_path: "authors"
+
+            - name: Read README.md
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              id: readme
+              uses: juliangruber/read-file-action@v1.1.6
+              with:
+                  path: README.md
+
+            - name: Auto-generate README
+              if: ${{ steps.newVersion.outputs.new-release-version && (contains(steps.readme.outputs.content, 'Simple Mod Framework mod template') || contains(steps.readme.outputs.content, 'This README was automatically generated from the mod''s manifest.')) }}
+              uses: DamianReeves/write-file-action@v1.2
+              with:
+                  path: README.md
+                  contents: |
+                      # ${{ steps.modName.outputs.prop }}
+                      ${{ steps.modDesc.outputs.prop }}
+
+                      ---
+
+                      `${{ steps.modID.outputs.prop }}` v${{ steps.newVersion.outputs.new-release-version }}, by ${{ join(fromJSON(steps.modAuthors.outputs.prop), ', ') }}. This README was automatically generated from the mod's manifest.
+                  write-mode: overwrite
+
+            - name: Format
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              run: npx @biomejs/biome format --write --config-path .github/biome.json
+
+            - name: Remove unnecessary files
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              continue-on-error: true
+              run: |
+                  rm -r .releaserc node_modules package.json package-lock.json
+                  git restore package.json package-lock.json
+
+            - name: Commit changes
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              uses: EndBug/add-and-commit@v9.1.0
+              with:
+                  default_author: github_actions
+                  message: "chore: mod update"
+                  tag: ${{ steps.newVersion.outputs.new-release-version }}
+
+            - name: Generate changelog
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              id: changelog
+              uses: loopwerk/tag-changelog@v1.0.4
+              with:
+                  token: ${{ secrets.GITHUB_TOKEN }}
+                  config_file: .github/tag-changelog-config.js
+                  exclude_types: other,docs,chore,build,ci,amend,refactor
+
+            - name: Optimize PNGs
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              run: |
+                  oxipng -o 5 -r . || true
+
+            - name: Package mod
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              run: |
+                  7z a -r mod.framework.${{ vars.USE_7Z == 'true' && '7z' || 'zip' }} * -xr@.modignore "-x!.modignore" "-x!.git" "-x!.github" "-x!.gitattributes" "-x!.gitignore"
+
+            - name: Recommend 7-Zip for large ZIP
+              if: ${{ steps.newVersion.outputs.new-release-version && vars.USE_7Z != 'true' }}
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              shell: bash
+              run: |
+                  set -euo pipefail
+
+                  if [ "$(stat -c %s mod.framework.zip)" -le $((30 * 1024 * 1024)) ]; then
+                      exit 0
+                  fi
+
+                  open_issues="$(gh issue list \
+                      --state open \
+                      --limit 100 \
+                      --json title \
+                      --jq 'map(select(.title == "Enable 7-Zip compression to reduce filesize")) | length')"
+
+                  if [ "$open_issues" -eq 0 ]; then
+                      gh issue create \
+                          --title "Enable 7-Zip compression to reduce filesize" \
+                          --body "The generated \`mod.framework.zip\` is larger than 30 MB. You can set the repository variable \`USE_7Z\` to \`true\` to use 7-Zip compression and reduce the download size for users. SMF supports this format natively, so users won't need to do anything special. This issue will close automatically when 7-Zip is enabled."
+                  fi
+
+            - name: Release
+              if: ${{ steps.newVersion.outputs.new-release-version }}
+              uses: softprops/action-gh-release@v1
+              with:
+                  name: ${{ steps.newVersion.outputs.new-release-version }}
+                  body: "[Install](https://hitman-resources.netlify.app/smf-install-link/${{ format('https://github.com/{0}/releases/download/{1}/mod.framework.{2}', github.repository, steps.newVersion.outputs.new-release-version, vars.USE_7Z == 'true' && '7z' || 'zip') }}) | [Download](${{ format('https://github.com/{0}/releases/download/{1}/mod.framework.{2}', github.repository, steps.newVersion.outputs.new-release-version, vars.USE_7Z == 'true' && '7z' || 'zip') }})\n\n${{ steps.changelog.outputs.changes }}"
+                  tag_name: ${{ steps.newVersion.outputs.new-release-version }}
+                  repository: ${{ github.repository }}
+                  files: |
+                      mod.framework.${{ vars.USE_7Z == 'true' && '7z' || 'zip' }}
+
+            - name: Upload to Nexus
+              env:
+                  NEXUS_API_KEY: ${{ secrets.NEXUS_API_KEY }}
+                  NEXUS_MOD_ID: ${{ vars.NEXUS_MOD_ID }}
+                  NEXUS_FILE_ID: ${{ vars.NEXUS_FILE_ID }}
+              if: ${{ steps.newVersion.outputs.new-release-version && env.NEXUS_API_KEY != '' && env.NEXUS_MOD_ID != '' && env.NEXUS_FILE_ID != '' }}
+              uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2
+              with:
+                  api_key: ${{ secrets.NEXUS_API_KEY }}
+                  file_id: ${{ vars.NEXUS_FILE_ID }}
+                  filename: mod.framework.${{ vars.USE_7Z == 'true' && '7z' || 'zip' }}
+                  version: ${{ steps.newVersion.outputs.new-release-version }}
+                  display_name: ${{ steps.modName.outputs.prop }}
+                  description: "Install with the Simple Mod Framework."
+                  update_mod_version: true
+                  mod_id: ${{ vars.NEXUS_MOD_ID }}
+                  changelog: ${{ steps.changelog.outputs.changes }}
+                  archive_existing_version: ${{ vars.NEXUS_ARCHIVE_EXISTING_VERSION || false }}
+                  show_requirements_pop_up: ${{ vars.NEXUS_SHOW_REQUIREMENTS_POPUP || false }}
