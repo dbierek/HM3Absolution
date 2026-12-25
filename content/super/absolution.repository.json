@@ -267,6 +267,7 @@
 		"Tile": ""
 	},
 	"7d5771d7-9623-8210-a83e-bb9f8c774181": {
+		"ID_": "7d5771d7-9623-8210-a83e-bb9f8c774181",
 		"Image": "images/navkit/hma_absolution/entrance.jpg",
 		"Name_LOC": "UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DEFAULT_NAME",
 		"Name": "Absolution Starting Location",
