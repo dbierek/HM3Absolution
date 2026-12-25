@@ -6,7 +6,7 @@
 	"description": "Hitman: Absolution's Absolution, exported from NavKit as a HITMAN 3 brick, with Hitman: Absolution's meshes, textures and static collision.",
 	"authors": ["AtomicForce"],
 	"frameworkVersion": "3.0.0",
-	"url": null,
+	"url": "https://github.com/dbierek/HM3Absolution",
 	"conditions": {
 		"supportedGames": ["h3"]
 	},
