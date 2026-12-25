@@ -19,10 +19,10 @@ All of them belong in `content/base`.
 
 You need Hitman: Absolution, HITMAN 3, Blender, Simple Mod Framework v3, and a version of NavKit later than v4.15.1: earlier ones don't make the animations.
 
-You also need the NavKit scene (`.nav.json`) that the mod was made from. It is not in this repository yet, so ask the author for it.
+The NavKit scene that the mod was made from is [kingofchinatown.nav.json](https://github.com/dbierek/HM3Absolution/blob/main/kingofchinatown.nav.json), in this repository.
 
 1. Put the mod's folder in the `Mods` folder of Simple Mod Framework.
 2. In NavKit's settings, set the HITMAN, Absolution and Blender paths.
-3. Open the scene in NavKit (**File > Open**).
+3. Open `kingofchinatown.nav.json` in NavKit (**File > Open**).
 4. Use **File > Export HITMAN 3 Mod Resources for Scene** and choose the mod's folder, the one with `manifest.json` in it. NavKit writes the missing files to `content/base` and keeps those that are already there.
 5. Deploy the mod with Simple Mod Framework.
