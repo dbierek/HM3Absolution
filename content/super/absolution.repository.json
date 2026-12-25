@@ -1,19 +1,43 @@
 {
-	"7d5771d7-9623-8210-a83e-bb9f8c774181": {
-		"Image": "images/navkit/hma_absolution/entrance.jpg",
-		"Name_LOC": "UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DEFAULT_NAME",
-		"Name": "Absolution Starting Location",
-		"Description": "UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DESC"
-	},
-	"124a795b-f1be-8815-a8c7-033946dd7d89": {
+	"8deccd97-2817-8815-a63d-927e929aa4b7": {
 		"CharacterSetIndex": 0,
-		"Description": "King",
+		"Description": "Charles A. Beadle",
 		"Description_LOC": "actor_description",
-		"Image": "images/navkit/hma_absolution/target_1.jpg",
-		"Name": "King",
-		"Outfit": "220eb5a2-0f5b-8fd7-a1d4-f8b76d7471b1",
+		"Image": "",
+		"Name": "Charles A. Beadle",
+		"Outfit": "94fac223-5494-86b7-a348-c8eebac57c60",
 		"OutfitVariationIndex": 0,
-		"Tile": "images/navkit/hma_absolution/target_1.jpg"
+		"Tile": ""
+	},
+	"746168c9-eb43-8459-aaa9-cbfacae0534b": {
+		"CharacterSetIndex": 0,
+		"Description": "Fa Wang",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Fa Wang",
+		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"17923c6c-2b47-8436-a463-ac016c0ca14c": {
+		"CharacterSetIndex": 0,
+		"Description": "Wu Bee",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Wu Bee",
+		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"e496a968-480b-8c8d-a0dd-3d8de1bd0688": {
+		"CharacterSetIndex": 0,
+		"Description": "Gang Teng",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Gang Teng",
+		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
 	},
 	"adbdd52b-ebf9-8a10-a0d2-b8bb57a9e5e4": {
 		"CharacterSetIndex": 0,
@@ -35,45 +59,26 @@
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"e1f54f59-2b71-85e4-a64f-4ddd83a82073": {
+	"42e34451-241a-81ac-ad4b-e9a66124a866": {
 		"CharacterSetIndex": 0,
-		"Description": "Lawrence O. White",
+		"Description": "Chan Hsu",
 		"Description_LOC": "actor_description",
 		"Image": "",
-		"Name": "Lawrence O. White",
-		"Outfit": "438eaa66-f3ff-80f4-afa9-91b5161fecbc",
+		"Name": "Chan Hsu",
+		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"1c13bbb8-8909-8d8b-ae66-e847c98a8154": {
-		"CharacterSetIndex": 0,
-		"Description": "David S. Thompson",
-		"Description_LOC": "actor_description",
+	"94fac223-5494-86b7-a348-c8eebac57c60": {
+		"CommonName": "Police Chicago Regular08",
+		"Name": "Police Chicago Regular08",
+		"Description": "Police Chicago Regular08",
+		"HeroDisguiseAvailable": false,
 		"Image": "",
-		"Name": "David S. Thompson",
-		"Outfit": "438eaa66-f3ff-80f4-afa9-91b5161fecbc",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"36263af2-7026-8aa5-a54f-2658d5e55030": {
-		"CharacterSetIndex": 0,
-		"Description": "Timothy M. Baggett",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Timothy M. Baggett",
-		"Outfit": "d6133e7a-cd6f-85d5-a449-c15e1370e848",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"14cbed0d-ff61-8057-af91-dc2bce605cee": {
-		"CharacterSetIndex": 0,
-		"Description": "Gregory T. Howard",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Gregory T. Howard",
-		"Outfit": "4b231d40-3528-845a-a7be-466c728c3fbf",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
+		"ImageTransparent": "",
+		"Category": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
 	},
 	"84241448-22a4-8926-ada0-d17e6839ee86": {
 		"CharacterSetIndex": 0,
@@ -85,55 +90,37 @@
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"4e76c830-b4b4-8b10-a225-c5e760eeb422": {
+	"f6f5971f-c602-8318-a921-18f65bd91906": {
+		"CommonName": "Police Chicago Regular12",
+		"Name": "Police Chicago Regular12",
+		"Description": "Police Chicago Regular12",
+		"HeroDisguiseAvailable": false,
+		"Image": "",
+		"ImageTransparent": "",
+		"Category": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
+	},
+	"1c13bbb8-8909-8d8b-ae66-e847c98a8154": {
 		"CharacterSetIndex": 0,
-		"Description": "Ty Warren",
+		"Description": "David S. Thompson",
 		"Description_LOC": "actor_description",
 		"Image": "",
-		"Name": "Ty Warren",
-		"Outfit": "76a92bfc-3dcf-8ffd-aaf6-716554c4a250",
+		"Name": "David S. Thompson",
+		"Outfit": "438eaa66-f3ff-80f4-afa9-91b5161fecbc",
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"31f7ffae-4a22-810d-a216-b994ba6538f3": {
-		"CharacterSetIndex": 0,
-		"Description": "William J. Christensen",
-		"Description_LOC": "actor_description",
+	"25d689a4-2d91-8b2d-ab53-988be0c96918": {
+		"CommonName": "Patriot Entourage DEALER",
+		"Name": "Patriot Entourage DEALER",
+		"Description": "Patriot Entourage DEALER",
+		"HeroDisguiseAvailable": false,
 		"Image": "",
-		"Name": "William J. Christensen",
-		"Outfit": "94fac223-5494-86b7-a348-c8eebac57c60",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"8b66d05c-e6b5-8763-a63b-9f8e6685ed11": {
-		"CharacterSetIndex": 0,
-		"Description": "Kevin Jamar",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Kevin Jamar",
-		"Outfit": "6c3e234f-1bd4-8c8b-a3f6-b00808b1423b",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"8b93127e-2c3d-89c6-a996-0595a3396b32": {
-		"CharacterSetIndex": 0,
-		"Description": "Ai Jen",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Ai Jen",
-		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"d03a5e5e-870e-86ef-a8ce-cd88768f7322": {
-		"CharacterSetIndex": 0,
-		"Description": "Genji Chou",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Genji Chou",
-		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
+		"ImageTransparent": "",
+		"Category": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
 	},
 	"2b174450-3df4-8d57-aa6b-73070a5db344": {
 		"CharacterSetIndex": 0,
@@ -142,96 +129,6 @@
 		"Image": "",
 		"Name": "Chin Tse",
 		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"746168c9-eb43-8459-aaa9-cbfacae0534b": {
-		"CharacterSetIndex": 0,
-		"Description": "Fa Wang",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Fa Wang",
-		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"fdc44302-c7e6-837a-afbc-f177e2e33325": {
-		"CharacterSetIndex": 0,
-		"Description": "Ning Tan",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Ning Tan",
-		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"7cd98cf3-a3f5-8500-ae63-90133cc400e5": {
-		"CharacterSetIndex": 0,
-		"Description": "Wei Peng",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Wei Peng",
-		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"4275fddb-37f6-8aa9-ad5e-cca9408e3a87": {
-		"CharacterSetIndex": 0,
-		"Description": "Li Wei",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Li Wei",
-		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"9cf7f255-139b-8bcb-a56e-7fa170f42ce6": {
-		"CharacterSetIndex": 0,
-		"Description": "Nan Er",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Nan Er",
-		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"17923c6c-2b47-8436-a463-ac016c0ca14c": {
-		"CharacterSetIndex": 0,
-		"Description": "Wu Bee",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Wu Bee",
-		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"b09baecb-525a-868b-a1d6-94b56e2ba736": {
-		"CharacterSetIndex": 0,
-		"Description": "Hing Chen",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Hing Chen",
-		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"42e34451-241a-81ac-ad4b-e9a66124a866": {
-		"CharacterSetIndex": 0,
-		"Description": "Chan Hsu",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Chan Hsu",
-		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"e496a968-480b-8c8d-a0dd-3d8de1bd0688": {
-		"CharacterSetIndex": 0,
-		"Description": "Gang Teng",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Gang Teng",
-		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
@@ -245,36 +142,6 @@
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"c7f6402c-9e34-8635-a7dd-85bb5678c101": {
-		"CharacterSetIndex": 0,
-		"Description": "Barry Keen",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Barry Keen",
-		"Outfit": "1ba05001-b428-8b0c-ad6f-45f9328ea5bf",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"6a59e71d-9539-814c-a81f-e28a9b072748": {
-		"CharacterSetIndex": 0,
-		"Description": "Reynaldo E. Medina",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Reynaldo E. Medina",
-		"Outfit": "4b231d40-3528-845a-a7be-466c728c3fbf",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
-	"8deccd97-2817-8815-a63d-927e929aa4b7": {
-		"CharacterSetIndex": 0,
-		"Description": "Charles A. Beadle",
-		"Description_LOC": "actor_description",
-		"Image": "",
-		"Name": "Charles A. Beadle",
-		"Outfit": "94fac223-5494-86b7-a348-c8eebac57c60",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
-	},
 	"07d05083-8f33-82f3-ae0e-86e8572fd442": {
 		"CharacterSetIndex": 0,
 		"Description": "Allan Hicks",
@@ -285,33 +152,34 @@
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"e6f37367-ddc0-8c88-acf3-b2f10e2ae49d": {
-		"CharacterSetIndex": 0,
-		"Description": "Marty Bennett",
-		"Description_LOC": "actor_description",
+	"89bddbe9-c58f-80d5-aaa3-acc6aaf6d338": {
+		"CommonName": "Asian Market Vendor Female",
+		"Name": "Asian Market Vendor Female",
+		"Description": "Asian Market Vendor Female",
+		"HeroDisguiseAvailable": false,
 		"Image": "",
-		"Name": "Marty Bennett",
-		"Outfit": "f6f5971f-c602-8318-a921-18f65bd91906",
-		"OutfitVariationIndex": 0,
-		"Tile": ""
+		"ImageTransparent": "",
+		"Category": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
 	},
-	"dc5e9d62-58a3-88c3-a0b6-18ad56932324": {
+	"36263af2-7026-8aa5-a54f-2658d5e55030": {
 		"CharacterSetIndex": 0,
-		"Description": "Chris Reegan",
+		"Description": "Timothy M. Baggett",
 		"Description_LOC": "actor_description",
 		"Image": "",
-		"Name": "Chris Reegan",
+		"Name": "Timothy M. Baggett",
 		"Outfit": "d6133e7a-cd6f-85d5-a449-c15e1370e848",
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
-	"21953e67-80dd-84da-aa89-b9bef3e32a8f": {
+	"7cd98cf3-a3f5-8500-ae63-90133cc400e5": {
 		"CharacterSetIndex": 0,
-		"Description": "Mickey Caps",
+		"Description": "Wei Peng",
 		"Description_LOC": "actor_description",
 		"Image": "",
-		"Name": "Mickey Caps",
-		"Outfit": "25d689a4-2d91-8b2d-ab53-988be0c96918",
+		"Name": "Wei Peng",
+		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
 		"OutfitVariationIndex": 0,
 		"Tile": ""
 	},
@@ -326,10 +194,20 @@
 		"IsHitmanSuit": false,
 		"TokenID": ""
 	},
-	"1ba05001-b428-8b0c-ad6f-45f9328ea5bf": {
-		"CommonName": "Police Chicago Regular05",
-		"Name": "Police Chicago Regular05",
-		"Description": "Police Chicago Regular05",
+	"124a795b-f1be-8815-a8c7-033946dd7d89": {
+		"CharacterSetIndex": 0,
+		"Description": "King",
+		"Description_LOC": "actor_description",
+		"Image": "images/navkit/hma_absolution/target_1.jpg",
+		"Name": "King",
+		"Outfit": "220eb5a2-0f5b-8fd7-a1d4-f8b76d7471b1",
+		"OutfitVariationIndex": 0,
+		"Tile": "images/navkit/hma_absolution/target_1.jpg"
+	},
+	"76a92bfc-3dcf-8ffd-aaf6-716554c4a250": {
+		"CommonName": "Police Chicago Regular06",
+		"Name": "Police Chicago Regular06",
+		"Description": "Police Chicago Regular06",
 		"HeroDisguiseAvailable": false,
 		"Image": "",
 		"ImageTransparent": "",
@@ -348,38 +226,101 @@
 		"IsHitmanSuit": false,
 		"TokenID": ""
 	},
-	"4b231d40-3528-845a-a7be-466c728c3fbf": {
-		"CommonName": "Police Chicago Regular01",
-		"Name": "Police Chicago Regular01",
-		"Description": "Police Chicago Regular01",
-		"HeroDisguiseAvailable": false,
+	"4275fddb-37f6-8aa9-ad5e-cca9408e3a87": {
+		"CharacterSetIndex": 0,
+		"Description": "Li Wei",
+		"Description_LOC": "actor_description",
 		"Image": "",
-		"ImageTransparent": "",
-		"Category": "",
-		"IsHitmanSuit": false,
-		"TokenID": ""
+		"Name": "Li Wei",
+		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
 	},
-	"76a92bfc-3dcf-8ffd-aaf6-716554c4a250": {
-		"CommonName": "Police Chicago Regular06",
-		"Name": "Police Chicago Regular06",
-		"Description": "Police Chicago Regular06",
-		"HeroDisguiseAvailable": false,
+	"4e76c830-b4b4-8b10-a225-c5e760eeb422": {
+		"CharacterSetIndex": 0,
+		"Description": "Ty Warren",
+		"Description_LOC": "actor_description",
 		"Image": "",
-		"ImageTransparent": "",
-		"Category": "",
-		"IsHitmanSuit": false,
-		"TokenID": ""
+		"Name": "Ty Warren",
+		"Outfit": "76a92bfc-3dcf-8ffd-aaf6-716554c4a250",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
 	},
-	"94fac223-5494-86b7-a348-c8eebac57c60": {
-		"CommonName": "Police Chicago Regular08",
-		"Name": "Police Chicago Regular08",
-		"Description": "Police Chicago Regular08",
-		"HeroDisguiseAvailable": false,
+	"d03a5e5e-870e-86ef-a8ce-cd88768f7322": {
+		"CharacterSetIndex": 0,
+		"Description": "Genji Chou",
+		"Description_LOC": "actor_description",
 		"Image": "",
-		"ImageTransparent": "",
-		"Category": "",
-		"IsHitmanSuit": false,
-		"TokenID": ""
+		"Name": "Genji Chou",
+		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"8b66d05c-e6b5-8763-a63b-9f8e6685ed11": {
+		"CharacterSetIndex": 0,
+		"Description": "Kevin Jamar",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Kevin Jamar",
+		"Outfit": "6c3e234f-1bd4-8c8b-a3f6-b00808b1423b",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"7d5771d7-9623-8210-a83e-bb9f8c774181": {
+		"Image": "images/navkit/hma_absolution/entrance.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DEFAULT_NAME",
+		"Name": "Absolution Starting Location",
+		"Description": "UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DESC"
+	},
+	"dc5e9d62-58a3-88c3-a0b6-18ad56932324": {
+		"CharacterSetIndex": 0,
+		"Description": "Chris Reegan",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Chris Reegan",
+		"Outfit": "d6133e7a-cd6f-85d5-a449-c15e1370e848",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"e1f54f59-2b71-85e4-a64f-4ddd83a82073": {
+		"CharacterSetIndex": 0,
+		"Description": "Lawrence O. White",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Lawrence O. White",
+		"Outfit": "438eaa66-f3ff-80f4-afa9-91b5161fecbc",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"9cf7f255-139b-8bcb-a56e-7fa170f42ce6": {
+		"CharacterSetIndex": 0,
+		"Description": "Nan Er",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Nan Er",
+		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"6a59e71d-9539-814c-a81f-e28a9b072748": {
+		"CharacterSetIndex": 0,
+		"Description": "Reynaldo E. Medina",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Reynaldo E. Medina",
+		"Outfit": "4b231d40-3528-845a-a7be-466c728c3fbf",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"e6f37367-ddc0-8c88-acf3-b2f10e2ae49d": {
+		"CharacterSetIndex": 0,
+		"Description": "Marty Bennett",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Marty Bennett",
+		"Outfit": "f6f5971f-c602-8318-a921-18f65bd91906",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
 	},
 	"6c3e234f-1bd4-8c8b-a3f6-b00808b1423b": {
 		"CommonName": "Police Chicago Regular09",
@@ -392,54 +333,113 @@
 		"IsHitmanSuit": false,
 		"TokenID": ""
 	},
-	"89bddbe9-c58f-80d5-aaa3-acc6aaf6d338": {
-		"CommonName": "Asian Market Vendor Female",
-		"Name": "Asian Market Vendor Female",
-		"Description": "Asian Market Vendor Female",
+	"220eb5a2-0f5b-8fd7-a1d4-f8b76d7471b1": {
+		"CommonName": "Arms Dealer",
+		"Name": "Arms Dealer",
+		"Description": "Arms Dealer",
 		"HeroDisguiseAvailable": false,
 		"Image": "",
 		"ImageTransparent": "",
 		"Category": "",
 		"IsHitmanSuit": false,
 		"TokenID": ""
+	},
+	"b09baecb-525a-868b-a1d6-94b56e2ba736": {
+		"CharacterSetIndex": 0,
+		"Description": "Hing Chen",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Hing Chen",
+		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"31f7ffae-4a22-810d-a216-b994ba6538f3": {
+		"CharacterSetIndex": 0,
+		"Description": "William J. Christensen",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "William J. Christensen",
+		"Outfit": "94fac223-5494-86b7-a348-c8eebac57c60",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"c7f6402c-9e34-8635-a7dd-85bb5678c101": {
+		"CharacterSetIndex": 0,
+		"Description": "Barry Keen",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Barry Keen",
+		"Outfit": "1ba05001-b428-8b0c-ad6f-45f9328ea5bf",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"4b231d40-3528-845a-a7be-466c728c3fbf": {
+		"CommonName": "Police Chicago Regular01",
+		"Name": "Police Chicago Regular01",
+		"Description": "Police Chicago Regular01",
+		"HeroDisguiseAvailable": false,
+		"Image": "",
+		"ImageTransparent": "",
+		"Category": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
+	},
+	"fdc44302-c7e6-837a-afbc-f177e2e33325": {
+		"CharacterSetIndex": 0,
+		"Description": "Ning Tan",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Ning Tan",
+		"Outfit": "954c74b4-b449-8ad1-a092-2f960ba49581",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"21953e67-80dd-84da-aa89-b9bef3e32a8f": {
+		"CharacterSetIndex": 0,
+		"Description": "Mickey Caps",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Mickey Caps",
+		"Outfit": "25d689a4-2d91-8b2d-ab53-988be0c96918",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"1ba05001-b428-8b0c-ad6f-45f9328ea5bf": {
+		"CommonName": "Police Chicago Regular05",
+		"Name": "Police Chicago Regular05",
+		"Description": "Police Chicago Regular05",
+		"HeroDisguiseAvailable": false,
+		"Image": "",
+		"ImageTransparent": "",
+		"Category": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
+	},
+	"8b93127e-2c3d-89c6-a996-0595a3396b32": {
+		"CharacterSetIndex": 0,
+		"Description": "Ai Jen",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Ai Jen",
+		"Outfit": "89bddbe9-c58f-80d5-aaa3-acc6aaf6d338",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
+	},
+	"14cbed0d-ff61-8057-af91-dc2bce605cee": {
+		"CharacterSetIndex": 0,
+		"Description": "Gregory T. Howard",
+		"Description_LOC": "actor_description",
+		"Image": "",
+		"Name": "Gregory T. Howard",
+		"Outfit": "4b231d40-3528-845a-a7be-466c728c3fbf",
+		"OutfitVariationIndex": 0,
+		"Tile": ""
 	},
 	"954c74b4-b449-8ad1-a092-2f960ba49581": {
 		"CommonName": "Asian Market Vendor Male ColorVariation",
 		"Name": "Asian Market Vendor Male ColorVariation",
 		"Description": "Asian Market Vendor Male ColorVariation",
-		"HeroDisguiseAvailable": false,
-		"Image": "",
-		"ImageTransparent": "",
-		"Category": "",
-		"IsHitmanSuit": false,
-		"TokenID": ""
-	},
-	"f6f5971f-c602-8318-a921-18f65bd91906": {
-		"CommonName": "Police Chicago Regular12",
-		"Name": "Police Chicago Regular12",
-		"Description": "Police Chicago Regular12",
-		"HeroDisguiseAvailable": false,
-		"Image": "",
-		"ImageTransparent": "",
-		"Category": "",
-		"IsHitmanSuit": false,
-		"TokenID": ""
-	},
-	"25d689a4-2d91-8b2d-ab53-988be0c96918": {
-		"CommonName": "Patriot Entourage DEALER",
-		"Name": "Patriot Entourage DEALER",
-		"Description": "Patriot Entourage DEALER",
-		"HeroDisguiseAvailable": false,
-		"Image": "",
-		"ImageTransparent": "",
-		"Category": "",
-		"IsHitmanSuit": false,
-		"TokenID": ""
-	},
-	"220eb5a2-0f5b-8fd7-a1d4-f8b76d7471b1": {
-		"CommonName": "Arms Dealer",
-		"Name": "Arms Dealer",
-		"Description": "Arms Dealer",
 		"HeroDisguiseAvailable": false,
 		"Image": "",
 		"ImageTransparent": "",
