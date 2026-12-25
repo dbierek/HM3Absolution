@@ -1,0 +1,30 @@
+{
+	"scene": "assembly:/_pro/scenes/navkit/absolutionkingofchinatown/scene_absolutionkingofchinatown.entity",
+	"actors": [],
+	"entrances": [
+		{
+			"id": "989030fe-08e7-4ff9-a450-a8f5a56ea196",
+			"isDefaultSpawn": true,
+			"isPreferredSpawn": true,
+			"WorldTransform": "0.99966, -0.026, 0, 0.026, 0.99966, 0, 0, 0, 1, 53.63812, 275.9848, 70.26686"
+		}
+	],
+	"Exits": [
+		{
+			"id": "ab6d0abe-d8eb-4c90-abca-ee3da63de004",
+			"WorldTransform": "0.99974, -0.02293, 0, 0.02293, 0.99974, 0, 0, 0, 1, 133.3938, 263.97839, 69.237",
+			"RequireKey": false
+		},
+		{
+			"id": "43b6b15e-1a60-485e-ac87-41b378754e14",
+			"WorldTransform": "0.28585, -0.95827, 0, 0.95827, 0.28585, 0, 0, 0, 1, 87.46069, 229.7188, 67.233",
+			"RequireKey": false
+		},
+		{
+			"id": "0aade084-9749-4704-af11-6114d19c0823",
+			"WorldTransform": "-0.0281, 0.99961, 0, -0.99961, -0.0281, 0, 0, 0, 1, 50.15825, 275.34579, 70.26687",
+			"RequireKey": false
+		}
+	],
+	"AgencyPickups": []
+}

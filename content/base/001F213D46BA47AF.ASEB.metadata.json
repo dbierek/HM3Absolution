@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+	"type": "ASEB",
+	"references": [
+		"[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_01.uic].pc_entityblueprint",
+		"00B388AB33E1DAC0"
+	]
+}

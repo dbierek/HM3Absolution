@@ -1,0 +1,25 @@
+{
+	"factory": "00CBCB5244D25813",
+	"blueprint": "00B7C9D8D525B552",
+	"rootEntity": "fffffffffffffffe",
+	"subEntities": {
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "Scene",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [
+		"[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/absolutionkingofchinatown.brick].pc_entitytype"
+	],
+	"subType": "scene",
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

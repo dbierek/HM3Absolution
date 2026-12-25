@@ -1,0 +1,10 @@
+{
+	"id": "[assembly:/_pro/scenes/navkit/hma/acts/80000006f41eb005.aln].pc_rtn",
+	"type": "MRTN",
+	"references": [
+		"[assembly:/_pro/scenes/navkit/hma/acts/80000006f41eb005_exit.mjba].pc_mjba",
+		"[assembly:/_pro/scenes/navkit/hma/acts/80000006f41eb005_enter.mjba].pc_mjba",
+		"[assembly:/_pro/scenes/navkit/hma/acts/80000006f41eb005_loop.mjba].pc_mjba",
+		"00E71E841B0C2B05"
+	]
+}

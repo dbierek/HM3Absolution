@@ -1,0 +1,185 @@
+{
+	"factory": "00134D24B4EAEEC4",
+	"blueprint": "001D8AC8B45F9D7A",
+	"rootEntity": "fef97ff8acf7ffaf",
+	"subEntities": {
+		"fef97ff8acf7ffaf": {
+			"parent": null,
+			"name": "Act",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_LOOSE"
+				}
+			},
+			"inputForwardings": {
+				"Start": { "Start": ["fe87aca65f14b9c8"] }
+			},
+			"propertyAliases": {
+				"m_AlignRotation": [
+					{
+						"originalProperty": "m_AlignRotation",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_MovementType": [
+					{
+						"originalProperty": "m_MovementType",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_aApproachPath": [
+					{
+						"originalProperty": "m_aApproachPath",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_bAlignPosition": [
+					{
+						"originalProperty": "m_bAlignPosition",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_bIgnoreEndCollision": [
+					{
+						"originalProperty": "m_bIgnoreEndCollision",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_eState": [
+					{
+						"originalProperty": "m_eState",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_eidParent": [
+					{
+						"originalProperty": "m_eidParent",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_fActTimeout": [
+					{
+						"originalProperty": "m_fActTimeout",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_mTransform": [
+					{
+						"originalProperty": "m_mTransform",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_pActor": [
+					{
+						"originalProperty": "m_pActor",
+						"originalEntity": "fe87aca65f14b9c8"
+					}
+				],
+				"m_ePerceptionSensitivity": [
+					{
+						"originalProperty": "m_ePerceptionSensitivity",
+						"originalEntity": "fe164e4ff1cb60d8"
+					}
+				]
+			},
+			"exposedInterfaces": {
+				"IWaypoint": "fe87aca65f14b9c8",
+				"ZSpatialEntity": "fe87aca65f14b9c8",
+				"IBoolCondition": "fe87aca65f14b9c8",
+				"ZActBehaviorEntity": "fe87aca65f14b9c8",
+				"ZBehaviorEntityBase": "fe87aca65f14b9c8"
+			}
+		},
+		"fe87aca65f14b9c8": {
+			"parent": "fef97ff8acf7ffaf",
+			"name": "ActBehavior",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actbehavior.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actbehavior.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": 0, "y": 0, "z": 0 },
+						"position": { "x": 0, "y": 0, "z": 0 }
+					}
+				},
+				"m_rAct": {
+					"type": "SEntityTemplateReference",
+					"value": "fe164e4ff1cb60d8"
+				},
+				"m_bAlignPosition": { "type": "bool", "value": false },
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_LOOSE"
+				},
+				"m_fActTimeout": { "type": "float32", "value": 5 },
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_aApproachPath": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_eState": {
+					"type": "ZActBehaviorEntity.EState",
+					"value": "IDLE"
+				},
+				"m_bIgnoreEndCollision": { "type": "bool", "value": true },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": null,
+					"postInit": true
+				}
+			},
+			"outputForwardings": {
+				"OnStart": { "OnStart": ["fef97ff8acf7ffaf"] },
+				"OnActTimeout": { "OnActTimeout": ["fef97ff8acf7ffaf"] },
+				"OnReached": { "OnReached": ["fef97ff8acf7ffaf"] }
+			}
+		},
+		"fe164e4ff1cb60d8": {
+			"parent": "fef97ff8acf7ffaf",
+			"name": "ChildNetwork",
+			"factory": "[assembly:/templates/markup/actorambience.template?/childnetworkact.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/actorambience.template?/childnetworkact.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_RuntimeNetworkResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/scenes/navkit/hma/acts/800000b4f3b105d2.aln].pc_rtn",
+						"type": "weak"
+					}
+				},
+				"m_bEnableAmbientLookat": {
+					"type": "bool",
+					"value": false
+				},
+				"m_ePerceptionSensitivity": {
+					"type": "EActorPerceptionSensitivity",
+					"value": "APS_AMBIENT"
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"subType": "template",
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

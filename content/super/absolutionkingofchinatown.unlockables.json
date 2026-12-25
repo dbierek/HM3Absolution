@@ -1,0 +1,83 @@
+{
+	"LOCATION_PARENT_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN": {
+		"Guid": "70d72948-f157-411a-a7a7-72f7dfeef382",
+		"Type": "location",
+		"Subtype": "location",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Icon": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+			"LockedIcon": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+			"DlcImage": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
+			"IsLocked": false,
+			"UpcomingContent": false,
+			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			"Background": "images/navkit/hma_absolutionkingofchinatown/location.jpg",
+			"Order": 0,
+			"LimitedLoadout": false,
+			"NormalLoadoutUnlock": "",
+			"ProgressionKey": "LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN",
+			"Season": 1,
+			"RequiredResources": [
+				"[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/scene_absolutionkingofchinatown.entity].entitytemplate"
+			],
+			"Entitlements": ["H1_LEGACY_STANDARD"]
+		}
+	},
+	"LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN": {
+		"Guid": "ebc8fcf7-49dc-4ac7-ab03-3568296b0329",
+		"Type": "location",
+		"Subtype": "sublocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"ParentLocation": "LOCATION_PARENT_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN",
+			"Icon": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+			"LockedIcon": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+			"DlcImage": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
+			"IsLocked": false,
+			"UpcomingContent": false,
+			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			"Background": "images/navkit/hma_absolutionkingofchinatown/mission.jpg",
+			"Order": 0,
+			"LimitedLoadout": false,
+			"ProgressionKey": "LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN",
+			"CreateContractId": "58e9a02a-47ad-48fe-a95c-719cb384af15",
+			"HideProgression": false,
+			"RequiredResources": [
+				"[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/scene_absolutionkingofchinatown.entity].entitytemplate"
+			],
+			"Entitlements": ["H1_LEGACY_EXPANSION"]
+		}
+	},
+	"STARTING_LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN": {
+		"Guid": "40bc44ab-2d7f-4393-a65a-e57ca458d129",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN",
+			"RepositoryId": "989030fe-08e7-4ff9-a450-a8f5a56ea196",
+			"Equip": [],
+			"UnlockOrder": 3
+		}
+	}
+}

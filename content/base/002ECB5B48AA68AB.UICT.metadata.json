@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_02.uic].pc_entitytype",
+	"type": "UICT",
+	"references": [
+		"002C4526CC9753E6",
+		"[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_02.uic].pc_entityblueprint"
+	]
+}

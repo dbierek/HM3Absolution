@@ -14,37 +14,37 @@
 		"contentFolders": ["content"],
 		"blobFolders": ["blobs"],
 		"localisation": {
-			"UI_NAVKIT_HMA_ABSOLUTION_CAMPAIGN": {
-				"english": "Absolution"
+			"UI_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_CAMPAIGN": {
+				"english": "AbsolutionKingOfChinatown"
 			},
-			"UI_NAVKIT_HMA_ABSOLUTION_TITLE": {
-				"english": "Absolution"
+			"UI_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_TITLE": {
+				"english": "AbsolutionKingOfChinatown"
 			},
-			"UI_NAVKIT_HMA_ABSOLUTION_DESC": {
-				"english": "Eliminate King in Absolution, from Hitman: Absolution."
+			"UI_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_DESC": {
+				"english": "Eliminate King in AbsolutionKingOfChinatown, from Hitman: Absolution."
 			},
-			"UI_LOCATION_PARENT_NAVKIT_HMA_ABSOLUTION_COUNTRY": {
+			"UI_LOCATION_PARENT_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_COUNTRY": {
 				"english": "Hitman: Absolution"
 			},
-			"UI_LOCATION_PARENT_NAVKIT_HMA_ABSOLUTION_CITY": {
-				"english": "Absolution"
+			"UI_LOCATION_PARENT_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_CITY": {
+				"english": "AbsolutionKingOfChinatown"
 			},
-			"UI_LOCATION_NAVKIT_HMA_ABSOLUTION_COUNTRY": {
+			"UI_LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_COUNTRY": {
 				"english": "Hitman: Absolution"
 			},
-			"UI_LOCATION_NAVKIT_HMA_ABSOLUTION_CITY": {
-				"english": "Absolution"
+			"UI_LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_CITY": {
+				"english": "AbsolutionKingOfChinatown"
 			},
-			"UI_LOCATION_NAVKIT_HMA_ABSOLUTION_TITLE": {
-				"english": "Absolution"
+			"UI_LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_TITLE": {
+				"english": "AbsolutionKingOfChinatown"
 			},
-			"UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DEFAULT_NAME": {
+			"UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_DEFAULT_NAME": {
 				"english": "Default"
 			},
-			"UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTION_DESC": {
-				"english": "47 starts in Absolution."
+			"UI_STARTING_LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_DESC": {
+				"english": "47 starts in AbsolutionKingOfChinatown."
 			}
 		},
-		"peacockPlugins": ["NavKit.HMAAbsolution.plugin.js"]
+		"peacockPlugins": ["NavKit.HMAAbsolutionkingofchinatown.plugin.js"]
 	}
 }

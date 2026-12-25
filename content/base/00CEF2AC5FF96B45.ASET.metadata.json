@@ -1,0 +1,9 @@
+{
+	"id": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+	"type": "ASET",
+	"references": [
+		"[assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_02.uic].pc_entitytype",
+		"002F0C25E6E34D14",
+		"[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/navkit/absolutionkingofchinatown/maps/navkit_absolutionkingofchinatown.swf?/navkit_absolutionkingofchinatown.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint"
+	]
+}

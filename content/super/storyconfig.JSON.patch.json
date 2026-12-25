@@ -5,15 +5,15 @@
 			"path": "/0",
 			"value": {
 				"Type": "mission",
-				"Name": "UI_NAVKIT_HMA_ABSOLUTION_CAMPAIGN",
+				"Name": "UI_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_CAMPAIGN",
 				"Image": "",
 				"Properties": {
-					"BackgroundImage": "images/navkit/hma_absolution/campaign.jpg"
+					"BackgroundImage": "images/navkit/hma_absolutionkingofchinatown/campaign.jpg"
 				},
 				"StoryData": [
 					{
 						"Type": "Mission",
-						"Id": "f1ee2d9a-f65d-8d95-ac74-be4a445b26fe"
+						"Id": "e79d557e-50a4-4481-a978-109b35385579"
 					}
 				]
 			}

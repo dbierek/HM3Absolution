@@ -1,0 +1,53 @@
+{
+	"Data": {
+		"EnableSaving": true,
+		"Objectives": [
+			{
+				"Id": "e0b353d7-81d8-4376-aba6-2886e0e5aa45",
+				"Category": "primary",
+				"ObjectiveType": "setpiece",
+				"DisplayAsKillObjective": true,
+				"ForceShowOnLoadingScreen": true,
+				"IsHidden": false,
+				"BriefingName": "$($repository 124a795b-f1be-4815-a8c7-033946dd7d89).Name",
+				"Image": "images/navkit/hma_absolutionkingofchinatown/target_1.jpg",
+				"HUDTemplate": { "display": "Eliminate King" },
+				"BriefingText": "Eliminate King",
+				"SuccessEvent": {
+					"EventName": "Kill",
+					"EventValues": {
+						"RepositoryId": "124a795b-f1be-4815-a8c7-033946dd7d89"
+					}
+				}
+			}
+		],
+		"GameDifficulties": [
+			{ "Difficulty": "easy", "Bricks": [] },
+			{ "Difficulty": "normal", "Bricks": [] },
+			{ "Difficulty": "hard", "Bricks": [] }
+		],
+		"Bricks": [],
+		"DevOnlyBricks": [],
+		"Entrances": ["989030fe-08e7-4ff9-a450-a8f5a56ea196"],
+		"GameChangers": [],
+		"GameChangerReferences": []
+	},
+	"Metadata": {
+		"Id": "e79d557e-50a4-4481-a978-109b35385579",
+		"IsPublished": true,
+		"Title": "UI_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_TITLE",
+		"Description": "UI_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN_DESC",
+		"CodeName_Hint": "absolutionkingofchinatown",
+		"ScenePath": "assembly:/_pro/scenes/navkit/absolutionkingofchinatown/scene_absolutionkingofchinatown.entity",
+		"TileImage": "images/navkit/hma_absolutionkingofchinatown/tile.jpg",
+		"Location": "LOCATION_NAVKIT_HMA_ABSOLUTIONKINGOFCHINATOWN",
+		"LastUpdate": "2026-01-01T00:00:00.000Z",
+		"CreationTimestamp": "2026-01-01T00:00:00.000Z",
+		"CreatorUserId": "fadb923c-e6bb-4283-a537-eb4d1150262e",
+		"Type": "mission",
+		"Release": "3.0.0",
+		"Entitlements": ["H2_LEGACY_EXPANSION"]
+	},
+	"UserData": {},
+	"SMF": {}
+}
