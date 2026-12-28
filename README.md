@@ -1,6 +1,6 @@
 # Hitman: Absolution
 
-The King of Chinatown mission of Hitman: Absolution as a playable HITMAN 3 mission, exported with [NavKit](https://github.com/dbierek/NavKit).
+The King of Chinatown mission of Hitman: Absolution as a playable HITMAN 3 mission, exported with [NavKit](https://github.com/glacier-modding/NavKit).
 
 ## Files that are missing from this repository and its releases
 
@@ -17,7 +17,7 @@ All of them belong in `content/base`.
 
 ### How to make them
 
-You need Hitman: Absolution, HITMAN 3, Blender, Simple Mod Framework v3, and a version of NavKit later than v4.15.1: earlier ones don't make the animations.
+You need Hitman: Absolution, HITMAN 3, Blender, Simple Mod Framework v3, and [NavKit](https://github.com/glacier-modding/NavKit/releases) v4.16.0 or later: earlier versions don't make the animations.
 
 The NavKit scene that the mod was made from is [kingofchinatown.nav.json](https://github.com/dbierek/HM3Absolution/blob/main/kingofchinatown.nav.json), in this repository.
 
